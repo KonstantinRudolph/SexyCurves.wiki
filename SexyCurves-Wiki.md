@@ -6,7 +6,7 @@ SexyCurves is a small, free open-source Unity-Editor Extension for the generatio
 * Generation of harmonic sine wave curves
 * Generation of harmonic cosine wave curves
 * Generation of natural exponential function curves  
-* _Coming Soon:_ Generation of polynomial function curves
+* _Coming soon:_ Generation of polynomial function curves
 
 ## Getting SexyCurves
 
