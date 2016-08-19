@@ -34,10 +34,10 @@ If you're happy with your changes apply them to the targeted curves by pressing 
 
 ## Versioning
 
-* Version numbers are specified as MAJOR.MINOR.PATCH
+* Version numbers are specified as MAJOR.MINOR.MISC
 * MAJOR version increases indicate new features.
 * MINOR version increases indicate new bugfixes.
-* PATCH version increases indicate minor changes like comments.
+* MISC version increases indicate minor changes like comments.
 
 ## Contributors
 
