@@ -1,5 +1,3 @@
-Welcome to the SexyCurves wiki!
-
 #SexyCurves
 SexyCurves is a small, free open-source Unity-Editor Extension for the generation of curves in the Unity3D-Engines particle system "Shuriken".
 
